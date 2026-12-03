@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "按下发布键之前"
 date: 2026-11-30
 description: "One day you'll leave this world behind. So live a life you will remember."
 ---
